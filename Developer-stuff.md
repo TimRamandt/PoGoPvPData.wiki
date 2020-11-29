@@ -1,17 +1,30 @@
 # data format
 
+indexes of the day starts
+indexes of the team switches
+indexes of the league switches
+the data
+
 ```
-- GL 2020-10-29 
-  W:Azumaril, Beedrill, Haunter
-  L:toxicroak, azumaril, al marowak
-  W:wormadame, fortress, azumaril
-~ ts: crustle, scolipede, al_ninetales
-  W:Azumaril, scolipede, herracross
-  L:Scolipede, al ninetales, crustle
-- GL 2020-10-30
-  W:Azumaril, al marowak, Haunter
-  D:Gengar, crustle, wigglytuff
-  W:Skuntank, azumaril, clefabble
-  L:Azumaril, beedrill, umbreon
-  W:Crustle, galuventula, beedril
+0 3;11
+1 4;8;12;18
+2 17
+3 - HC 2020-10-29
+4 ~ts: scolipede, al_ninetales, crustle
+5 W:Azumaril, Beedrill, Haunter
+6 L:toxicroak, azumaril, al marowak
+7 W:wormadame, fortress, azumaril
+8 ~ts: beedrill, al_ninetales, scolipede
+9 W:Azumaril, scolipede, herracross
+10 L:Scolipede, al ninetales, crustle
+11 - HC 2020-10-30
+12 ~ts: haunter, al_ninetales, crustle
+13 W:Azumaril, al marowak, Haunter
+14 D:Gengar, crustle, wigglytuff
+15 W:Skuntank, azumaril, clefabble
+16 L:Azumaril, beedrill, umbreon
+17 ~ls: GL
+18 ~ts: gl_stunfisk, altaria, castform(rainy)
+19 W:azumaril, skarmory, sh_machamp
 ```
+The incremental number should **not** be registered on the datafile. As they are the index number and gain a better understanding on the indexes. at the top of the file.
