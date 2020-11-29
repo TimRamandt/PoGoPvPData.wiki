@@ -5,8 +5,8 @@
 indexes of the day inits
 indexes of when the user switched teams
 indexes of when the user switched the league
-```
 the data
+```
 
 ### example
 ```
