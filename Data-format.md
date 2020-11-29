@@ -1,10 +1,12 @@
 # data format
 
+## summary
 indexes of the day starts
 indexes of the team switches
 indexes of the league switches
 the data
 
+### example
 ```
 0 3;11
 1 4;8;12;18
