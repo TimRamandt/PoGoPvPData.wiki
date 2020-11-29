@@ -1,9 +1,11 @@
 # data format
 
 ## summary
-indexes of the day starts
-indexes of the team switches
-indexes of the league switches
+```
+indexes of the day inits
+indexes of when the user switched teams
+indexes of when the user switched the league
+```
 the data
 
 ### example
