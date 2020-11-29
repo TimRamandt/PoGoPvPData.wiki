@@ -27,4 +27,15 @@ the data
 18 ~ts: gl_stunfisk, altaria, castform(rainy)
 19 W:azumaril, skarmory, sh_machamp
 ```
-The incremental number should **not** be registered on the datafile. As they are the index number and gain a better understanding on the indexes. at the top of the file.
+The incremental number should **not** be registered on the datafile. As they are the index number and gain a better understanding on the indexes. at the top of the file. 
+
+If there is no league switch or team switch. The start of that line should be an x 
+In this example, the user didn't do a league switch
+```
+0 3
+1 4
+2 x
+3 - CC 2020-11-29
+4 ~ts: al_raichu, hypno, whiscash
+5 L: skarmory, obstagoon, whishcost
+```
